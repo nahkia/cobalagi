@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-navy-50 text-navy-900 antialiased; font-family: Inter, ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif; }
+  table { border-collapse: collapse; }
+}
+@layer components {
+  .card { @apply bg-white rounded-xl border border-navy-100 shadow-card; }
+  .btn { @apply inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition border border-navy-200 bg-white text-navy-800 hover:bg-navy-50 disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply bg-leaf-600 border-leaf-600 text-white hover:bg-leaf-700; }
+  .btn-danger { @apply bg-red-600 border-red-600 text-white hover:bg-red-700; }
+  .input { @apply w-full rounded-lg border border-navy-200 bg-white px-2.5 py-1.5 text-sm text-navy-900 focus:outline-none focus:ring-2 focus:ring-leaf-400 focus:border-leaf-500; }
+  .th { @apply px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-navy-500 bg-navy-50 whitespace-nowrap; }
+  .td { @apply px-3 py-2 text-sm text-navy-800 border-t border-navy-100 whitespace-nowrap; }
+}
+@media print { aside, header, .no-print { display: none !important; } }
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
